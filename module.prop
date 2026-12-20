@@ -1,0 +1,6 @@
+id=mtk-pq-disable
+name=MTK PQ disable
+version=v1.0
+versionCode=1
+author=rythlan
+description=turns off mediatek pq / miravision display enhancement. systemless, /vendor untouched. poco m5s / redmi note 10s, miui 14. toggle off in magisk + reboot to undo.
